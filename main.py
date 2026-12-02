@@ -15,6 +15,9 @@ ENTRY_TEXT = (
     "than to any bowl it was ever meant to seal."
 )
 
+# Second revision: guard the 1–280 char, single-sentence placard gate.
+assert 1 <= len(ENTRY_TEXT) <= 280 and ENTRY_TEXT.count(".") == 1
+
 
 def main() -> None:
     output_path = "/output/entry.txt"
